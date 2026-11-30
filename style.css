@@ -106,3 +106,19 @@ input:checked + span {
 #aviso {
   color: #1d4ed8;
 }
+
+.detalhes p {
+    font-style: italic;
+}
+
+.materiais li:last-child {
+    text-decoration: underline;
+}
+
+.atividade:not(.destaque) {
+    border-style: dashed;
+}
+
+input[type="text"], input[type="email"] {
+    font-size: 16px;
+}
